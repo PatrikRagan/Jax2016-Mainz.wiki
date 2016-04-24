@@ -1,3 +1,7 @@
+# JAX 2016 Mainz
+
+http://anypack.xf.cz/jax2016/IMG_2164.JPG
+
 # Wednesday 20.4.2016: #
 
 ### 10:00 Wie sieht ein Microservices-Technologiestack aus? ###
@@ -100,6 +104,8 @@ CONS: slow initialization of NASHORN engine due to non thread safety of React.
 
 
 # Thursday 21.4.2016: #
+
+![](http://anypack.xf.cz/jax2016/IMG_2246.JPG)
 
 ### 8:00 Jenseits von Flux - Skalierbare Frontned-Architekturen mit Publish/Subscribe ###
 
