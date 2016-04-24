@@ -104,7 +104,9 @@ CONS: slow initialization of NASHORN engine due to non thread safety of React.
 ### 8:00 Jenseits von Flux - Skalierbare Frontned-Architekturen mit Publish/Subscribe ###
 
 This presentation showed Flux, Redux and PubSub and compare them.
-https://github.com/x1b/jenseits-von-flux-jax2016
+* https://github.com/x1b/jenseits-von-flux-jax2016
+
+* https://github.com/voronianski/flux-comparison
 
 Flux constant communication between server and client,
 lifecycle: (in circle) ... -> action -> state -> view -> ... ,
