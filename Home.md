@@ -1,6 +1,6 @@
 # JAX 2016 Mainz
 
-http://anypack.xf.cz/jax2016/IMG_2164.JPG
+![](http://anypack.xf.cz/jax2016/IMG_2164.JPG)
 
 # Wednesday 20.4.2016: #
 
