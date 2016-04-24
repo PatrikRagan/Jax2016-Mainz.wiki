@@ -27,14 +27,17 @@ Greylog
 
 This presentation was about open source product from Oracle. This is first opensource developed from beginning by Oracle, not bought from some other company.
 Oracle JavaScript Extension Toolkit (Oracle JET)
+![](http://anypack.xf.cz/jax2016/IMG_2141.JPG)
 
 modular javascript tool,
 modules are loaded when are required,
 two way data binding,
 
-
+![](http://anypack.xf.cz/jax2016/IMG_2144.JPG)
 
 ### 15:00 Building low Latency Microservices and Monoliths in Java using high Performance Serialization and Messaging ###
+
+![](http://anypack.xf.cz/jax2016/IMG_2188.JPG)
 
 transparency of microservices,
 must be testable in isolation,
@@ -75,6 +78,8 @@ I asked the presenter if the websockets will be still needed with HTTP2. And he 
 
 ### 18:00 Isomorphe JavaScript-Web-Apps auf der JVM mit React und Java EE MVC ###
 
+https://github.com/sdeleuze/spring-react-isomorphic
+https://github.com/winterbe/spring-react-example
 
 Isomorphic and universal javascript are the same.
 NASHORN engine;
@@ -99,6 +104,7 @@ CONS: slow initialization of NASHORN engine due to non thread safety of React.
 ### 8:00 Jenseits von Flux - Skalierbare Frontned-Architekturen mit Publish/Subscribe ###
 
 This presentation showed Flux, Redux and PubSub and compare them.
+https://github.com/x1b/jenseits-von-flux-jax2016
 
 Flux constant communication between server and client,
 lifecycle: (in circle) ... -> action -> state -> view -> ... ,
@@ -128,6 +134,7 @@ the best seems to be PubSub.
 ### 10:45 Flux architektur mit JavaFX ###
 
 I did not plan to visit this presentation but the one I choosed was cancelled.
+https://github.com/lestard/FluxFX
 
 every component has render function with piece of "page",
 every change will rerender whole component and all subcomponents,
@@ -145,6 +152,7 @@ ClientID
 
 ### 15:30 Infrastruktur fuer Microservices: Docker Orchestration ###
 
+https://blog.docker.com/2016/04/docker-engine-1-11-runc/
 
 Docker for microservices:
 Docker engine,
