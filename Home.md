@@ -2,7 +2,7 @@
 
 ### 10:00 Wie sieht ein Microservices-Technologiestack aus? ###
 
-
+![](http://anypack.xf.cz/jax2016/IMG_2137.JPG)
 
 This presentation described which technologies are required and helpfull to create microservices.
 Hashicorp, Hateos;
