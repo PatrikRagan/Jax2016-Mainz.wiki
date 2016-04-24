@@ -17,8 +17,8 @@ service discovery,
 JSON web token,
 single sign on for all microservices,
 consumer driven contract test 
-=> https://github.com/realestate-com-au/pact
-=> https://github.com/thoughtworks/pacto
+* => https://github.com/realestate-com-au/pact
+* => https://github.com/thoughtworks/pacto
 wiremock,
 
 ELK stack: 
@@ -45,14 +45,14 @@ two way data binding,
 
 transparency of microservices,
 must be testable in isolation,
-http://vanilla-java.github.io/
+* http://vanilla-java.github.io/
 JMS,
 Aeron,
 Chronicle-Queue,
 JMH Java latency benchmark harness tool, (JMH is a Java harness for building, running, and analysing nano/micro/milli/macro benchmarks written in Java and other languages targetting the JVM.),
 timings in asychronous threads,
 timings from any point in process to another,
-openHFT => https://github.com/OpenHFT
+* openHFT => https://github.com/OpenHFT
 
 
 ### 16:45 HTTP/2 and Java 9 ###
@@ -82,8 +82,8 @@ I asked the presenter if the websockets will be still needed with HTTP2. And he 
 
 ### 18:00 Isomorphe JavaScript-Web-Apps auf der JVM mit React und Java EE MVC ###
 
-https://github.com/sdeleuze/spring-react-isomorphic
-https://github.com/winterbe/spring-react-example
+* https://github.com/sdeleuze/spring-react-isomorphic
+* https://github.com/winterbe/spring-react-example
 
 Isomorphic and universal javascript are the same.
 NASHORN engine;
@@ -95,7 +95,7 @@ Webpack and Babel transform JXS to Js,
 Flux is architecture for React,
 immutable data structures,
 lifecycle: action ->dispatcher -> store -> view
-ozark-react (MVC 1.0 , Java EE 8) => https://github.com/dasniko/ozark-react ,
+* ozark-react (MVC 1.0 , Java EE 8) => https://github.com/dasniko/ozark-react ,
 
 Javascript change will not appearin browser DOM , it is hold in virtual DOM and show to current browser,
 When we open new browser window with that page new request will be created, data will be persisted and eventually shown in another browser with DOM changed,
@@ -160,7 +160,7 @@ ClientID
 
 ### 15:30 Infrastruktur fuer Microservices: Docker Orchestration ###
 
-https://blog.docker.com/2016/04/docker-engine-1-11-runc/
+* https://blog.docker.com/2016/04/docker-engine-1-11-runc/
 
 Docker for microservices:
 Docker engine,
@@ -172,7 +172,7 @@ group your containers,
 group share storage, net etc.,
 Kubernetes replication controller,
 Kubernetes service,
-=> https://github.com/infrabricks/kubernetes-standalone
+* => https://github.com/infrabricks/kubernetes-standalone
 
 
 
@@ -203,6 +203,7 @@ In Friday we actually programmed.
 We should made our application resilient.
 We get core project and failing test which we should make green by implementing mentioned thing.
 It was very interesting and great approach how to teach this.
+REPO: https://github.com/ufried/resilience-tutorial.git
 
 Whole event was well organized and I am glad that i get an opportunity to participate.
 
