@@ -19,6 +19,7 @@ single sign on for all microservices,
 consumer driven contract test 
 * => https://github.com/realestate-com-au/pact
 * => https://github.com/thoughtworks/pacto
+
 wiremock,
 
 ELK stack: 
@@ -46,12 +47,14 @@ two way data binding,
 transparency of microservices,
 must be testable in isolation,
 * http://vanilla-java.github.io/
+
 JMS,
 Aeron,
 Chronicle-Queue,
 JMH Java latency benchmark harness tool, (JMH is a Java harness for building, running, and analysing nano/micro/milli/macro benchmarks written in Java and other languages targetting the JVM.),
 timings in asychronous threads,
 timings from any point in process to another,
+
 * openHFT => https://github.com/OpenHFT
 
 
