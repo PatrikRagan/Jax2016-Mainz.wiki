@@ -206,6 +206,7 @@ In Friday we actually programmed.
 We should made our application resilient.
 We get core project and failing test which we should make green by implementing mentioned thing.
 It was very interesting and great approach how to teach this.
+
 REPO: https://github.com/ufried/resilience-tutorial.git
 
 Whole event was well organized and I am glad that i get an opportunity to participate.
