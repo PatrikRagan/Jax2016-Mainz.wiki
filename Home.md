@@ -57,6 +57,7 @@ timings from any point in process to another,
 
 * openHFT => https://github.com/OpenHFT
 
+![](http://anypack.xf.cz/jax2016/IMG_2138.JPG)
 
 ### 16:45 HTTP/2 and Java 9 ###
 
